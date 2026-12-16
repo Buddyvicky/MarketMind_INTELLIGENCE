@@ -4,10 +4,10 @@ A neon-purple retail intelligence interface for mall owners, retailers and multi
 
 ## Run locally
 
-1. Extract the ZIP and open the `marketmind-ai` folder.
-2. Run `python -m http.server 5500` in this folder.
-3. Visit `http://localhost:5500/index.html`.
-4. Open **Import POS data** and upload a POS transaction CSV. The supplied template is `sample-data/retail-pos-template.csv`.
+
+ Run `python -m http.server 5500` in this folder.
+ Visit `http://localhost:5500/index.html`.
+ Open **Import POS data** and upload a POS transaction CSV. The supplied template is `sample-data/retail-pos-template.csv`.
 
 ## POS import format
 
