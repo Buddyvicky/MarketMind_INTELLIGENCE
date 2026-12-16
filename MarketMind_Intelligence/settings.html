@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Settings — MarketMind Intelligence</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/dashboard.css"><link rel="stylesheet" href="css/neon.css">
+<link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/enterprise.css">
+<link rel="stylesheet" href="css/settings-analytics.css">
+<link rel="stylesheet" href="css/retail-shell.css"></head>
+<body class="app-body">
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<a class="brand" href="dashboard.html"><span class="brand-mark">✧</span><span>MARKETMIND <b>INTELLIGENCE</b></span></a>
+<div class="workspace-label">RETAIL WORKSPACE</div>
+<nav class="side-nav">
+<a href="dashboard.html" data-page="dashboard"><span>▦</span> Overview</a>
+<a href="analytics.html" data-page="analytics"><span>⌁</span> Analytics</a>
+<a href="campaigns.html"><span>◫</span> Products & shops</a>
+<a href="upload.html"><span>⇧</span> Import POS data</a>
+<a href="ai-insights.html"><span>◈</span> Product intelligence</a>
+<a href="reports.html"><span>▤</span> Reports</a>
+<a href="settings.html" data-page="settings"><span>⚙</span> Settings</a>
+</nav><div class="sidebar-bottom"><div class="demo-tag">● Local workspace</div><button id="logoutBtn" class="nav-button">↪ Log out</button></div>
+</aside>
+<main class="main-area">
+<header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Toggle navigation">☰</button><div><p class="breadcrumb">Workspace / Configuration</p><h1>Project settings</h1></div><span class="date-chip">INR · Asia/Kolkata</span></header>
+<section class="settings-intro"><div><h2>Configure your retail workspace</h2><p>Manage project identity, mall and business information, reporting preferences, and local POS data. These settings personalize the workspace and do not change the source transaction values.</p></div></section>
+<div class="settings-grid">
+<div class="settings-stack">
+<section class="settings-panel">
+<div class="settings-project-head"><div class="project-mark">✧</div><div><h3>Project information</h3><small>Workspace identity and ownership details</small></div></div>
+<form id="projectForm" class="settings-form">
+<label>Project / workspace name<input name="workspaceName" maxlength="80" placeholder="e.g. Chennai Central Mall" required></label>
+<label>Project type<select name="projectType"><option value="Shopping mall">Shopping mall</option><option value="Retail chain">Retail chain</option><option value="Department store">Department store</option><option value="Retail store">Retail store</option><option value="Other">Other</option></select></label>
+<label>Company / mall owner<input name="organization" maxlength="100" placeholder="Organization name"></label>
+<label>Project owner / administrator<input name="owner" maxlength="80" placeholder="Name or team"></label>
+<label>Business email<input name="email" type="email" maxlength="120" placeholder="admin@example.com"></label>
+<label>Contact number<input name="phone" type="tel" maxlength="20" placeholder="+91"></label>
+<label>Location / city<input name="location" maxlength="100" placeholder="Chennai, Tamil Nadu"></label>
+<label>Number of shops<input name="shopCount" type="number" min="0" step="1" placeholder="e.g. 45"></label>
+<label class="full">Project description<textarea name="description" maxlength="500" placeholder="Describe the mall, retail operation, or analytics project."></textarea></label>
+<div class="full settings-actions"><button class="btn btn-primary" type="submit">Save project information</button><button class="btn btn-secondary" type="reset">Reset form</button></div>
+</form><p id="projectStatus" class="settings-status" aria-live="polite"></p>
+</section>
+<section class="settings-panel">
+<h3>Reporting preferences</h3><p>Choose how dates and reporting periods are presented. Currency remains fixed to Indian Rupees across the application.</p>
+<form id="reportingForm" class="settings-form">
+<label>Reporting timezone<select name="timezone"><option value="Asia/Kolkata">India Standard Time (Asia/Kolkata)</option><option value="UTC">UTC</option></select></label>
+<label>Week starts on<select name="weekStart"><option value="Monday">Monday</option><option value="Sunday">Sunday</option></select></label>
+<label>Default reporting period<select name="defaultPeriod"><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="monthly">Monthly</option><option value="all">All imported dates</option></select></label>
+<label>Currency<input value="INR — Indian Rupee (₹)" disabled></label>
+<div class="full settings-actions"><button class="btn btn-primary" type="submit">Save reporting preferences</button></div>
+</form><p id="reportingStatus" class="settings-status" aria-live="polite"></p>
+</section>
+</div>
+<div class="settings-stack">
+<section class="settings-panel">
+<h3>Workspace overview</h3><p>Live details from this browser's imported POS data.</p>
+<div class="settings-list">
+<div class="settings-list-row"><span>Workspace</span><strong id="overviewWorkspace">Not configured</strong></div>
+<div class="settings-list-row"><span>Imported transaction rows</span><strong id="overviewRows">0</strong></div>
+<div class="settings-list-row"><span>Shops represented</span><strong id="overviewShops">0</strong></div>
+<div class="settings-list-row"><span>Products represented</span><strong id="overviewProducts">0</strong></div>
+<div class="settings-list-row"><span>Latest transaction date</span><strong id="overviewLatest">—</strong></div>
+<div class="settings-list-row"><span>Last import</span><strong id="overviewImport">No import recorded</strong></div>
+</div>
+</section>
+<section class="settings-panel">
+<h3>About this project</h3><p>MarketMind Intelligence is a retail POS analytics workspace for mall owners, retail operators and store teams.</p>
+<div class="settings-list">
+<div class="settings-list-row"><span>Application</span><strong>MarketMind Intelligence</strong></div>
+<div class="settings-list-row"><span>Edition</span><strong>Retail POS Analytics</strong></div>
+<div class="settings-list-row"><span>Currency</span><strong>INR only</strong></div>
+<div class="settings-list-row"><span>Data source</span><strong>POS CSV import</strong></div>
+<div class="settings-list-row"><span>Storage mode</span><strong>Browser local storage</strong></div>
+</div>
+</section>
+</div>
+</div>
+<footer class="app-footer">MarketMind Intelligence · Project settings are saved in this browser.</footer>
+</main></div>
+<script type="module" src="js/settings.js"></script><script type="module" src="js/shell.js"></script>
+</body></html>
