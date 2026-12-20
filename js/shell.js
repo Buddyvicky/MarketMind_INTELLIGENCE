@@ -1,0 +1,1 @@
+const menu=document.getElementById("menuBtn"),sidebar=document.getElementById("sidebar");menu?.addEventListener("click",()=>sidebar?.classList.toggle("open"));const current=location.pathname.split("/").pop().replace(".html","");document.querySelectorAll(".side-nav a").forEach(a=>{if(a.dataset.page===current)a.classList.add("active")});

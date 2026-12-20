@@ -1,0 +1,4 @@
+date,transaction_id,workspace,shop_name,zone,product_name,category,units_sold,unit_price,discount,returns,cost_of_goods,stock_on_hand,area_sqft
+2026-12-12,TXN-1001,City Centre Mall,Northstar Electronics,North Wing,Wireless Earbuds,Electronics,2,2499,100,0,3100,28,1200
+2026-12-12,TXN-1002,City Centre Mall,Urban Apparel,South Wing,Cotton Shirt,Fashion,1,1599,0,0,780,42,900
+2026-12-13,TXN-1003,City Centre Mall,Northstar Electronics,North Wing,Smart Watch,Electronics,1,4999,250,0,3200,12,1200
